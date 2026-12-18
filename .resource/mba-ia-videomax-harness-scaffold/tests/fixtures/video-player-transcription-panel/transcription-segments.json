@@ -1,0 +1,9 @@
+{
+  "language": "en",
+  "segments": [
+    { "start": 0.0, "end": 4.5, "text": "Hello and welcome to the sample video." },
+    { "start": 4.5, "end": 9.0, "text": "Today we explore the topic together." },
+    { "start": 9.0, "end": 13.5, "text": "Let us begin by laying out the agenda." },
+    { "start": 13.5, "end": 18.0, "text": "Thank you for watching." }
+  ]
+}

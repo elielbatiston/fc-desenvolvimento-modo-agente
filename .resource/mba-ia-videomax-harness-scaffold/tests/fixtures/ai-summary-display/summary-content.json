@@ -1,0 +1,10 @@
+{
+  "overview": "Week four of the NLP series covers the attention mechanism end-to-end, starting from the intuition behind why attention is useful for sequence models, walking through the mathematics of scaled dot-product attention, and ending with the parallelism advantages it offers compared to traditional recurrent architectures. The session also discusses gradient flow through the softmax layer and the role of positional encodings in transformer-based models.",
+  "keyTopics": [
+    "Why attention is just a matmul plus softmax",
+    "Q, K, and V projections and how they are computed",
+    "Parallelism advantage versus recurrent neural networks",
+    "Gradient flow through the softmax layer",
+    "Positional encodings and their effect on the transformer"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "prd_path": "docs/PRD.md",
+  "generated_at": "2026-05-02T18:29:09Z",
+  "features": {
+    "F01": {
+      "name": "Landing Page",
+      "priority": 2,
+      "wave": 1,
+      "dependencies": [],
+      "status": "done",
+      "cycles": 0,
+      "failure_reason": null,
+      "report_path": "docs/F01-landing-page/eval-report-2026-05-02T18-12-44Z.md",
+      "started_at": "2026-05-02T17:25:37Z",
+      "updated_at": "2026-05-02T18:46:35Z",
+      "completed_at": "2026-05-02T18:46:35Z"
+    },
+    "F02": {
+      "name": "Authentication System",
+      "priority": 1,
+      "wave": 1,
+      "dependencies": [],
+      "status": "done",
+      "cycles": 0,
+      "failure_reason": null,
+      "report_path": "docs/F02-authentication-system/eval-report-2026-05-02T20-04-45Z.md",
+      "started_at": "2026-05-02T20:02:07Z",
+      "updated_at": "2026-05-02T20:16:10Z",
+      "completed_at": "2026-05-02T20:16:10Z"
+    },
+    "F03": {
+      "name": "Video Upload",
+      "priority": 1,
+      "wave": 2,
+      "dependencies": [
+        "F02"
+      ],
+      "status": "done",
+      "cycles": 2,
+      "failure_reason": null,
+      "report_path": "docs/F03-video-upload/eval-report-2026-05-02T22-07-56Z.md",
+      "started_at": "2026-05-02T20:55:22Z",
+      "updated_at": "2026-05-02T22:07:56Z",
+      "completed_at": "2026-05-02T22:07:56Z"
+    },
+    "F04": {
+      "name": "Video Library",
+      "priority": 1,
+      "wave": 3,
+      "dependencies": [
+        "F02",
+        "F03"
+      ],
+      "status": "done",
+      "cycles": 1,
+      "failure_reason": null,
+      "report_path": "docs/F04-video-library/eval-report-2026-05-03T00-59-11Z.md",
+      "started_at": "2026-05-02T23:47:46Z",
+      "updated_at": "2026-05-03T01:10:35Z",
+      "completed_at": "2026-05-03T01:10:35Z"
+    },
+    "F05": {
+      "name": "Folder Organization",
+      "priority": 2,
+      "wave": 4,
+      "dependencies": [
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "status": "fail",
+      "cycles": 1,
+      "failure_reason": "1 contract item failed; E2E-FOLDER-LIFECYCLE-01 — MoveToFolderDialog uses stale initialFolders prop, missing in-session-created folder",
+      "report_path": "docs/F05-folder-organization/eval-report-2026-05-03T06-13-28Z.md",
+      "started_at": "2026-05-03T05:43:31Z",
+      "updated_at": "2026-05-03T06:35:00Z",
+      "completed_at": null
+    },
+    "F06": {
+      "name": "Tag Organization",
+      "priority": 2,
+      "wave": 4,
+      "dependencies": [
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "status": "done",
+      "cycles": 0,
+      "failure_reason": null,
+      "report_path": "docs/F06-tag-organization/eval-report-2026-05-03T13-21-53Z.md",
+      "started_at": null,
+      "updated_at": "2026-05-03T13:21:53Z",
+      "completed_at": "2026-05-03T13:21:53Z"
+    },
+    "F07": {
+      "name": "Background Processing Pipeline",
+      "priority": 1,
+      "wave": 3,
+      "dependencies": [
+        "F03"
+      ],
+      "status": "done",
+      "cycles": 2,
+      "failure_reason": null,
+      "report_path": "docs/F07-background-processing-pipeline/eval-report-2026-05-02T22-30-00Z.md",
+      "started_at": "2026-05-03T00:30:00Z",
+      "updated_at": "2026-05-02T22:30:00Z",
+      "completed_at": "2026-05-02T22:30:00Z"
+    },
+    "F08": {
+      "name": "Video Player with Transcription Panel",
+      "priority": 1,
+      "wave": 4,
+      "dependencies": [
+        "F03",
+        "F07"
+      ],
+      "status": "done",
+      "cycles": 3,
+      "failure_reason": null,
+      "report_path": "docs/F08-video-player-with-transcription-panel/eval-report-2026-05-03T07-30-14Z.md",
+      "started_at": "2026-05-03T07:00:00Z",
+      "updated_at": "2026-05-03T17:00:00Z",
+      "completed_at": "2026-05-03T07:30:14Z"
+    },
+    "F09": {
+      "name": "In-Video Transcription Search",
+      "priority": 2,
+      "wave": 5,
+      "dependencies": [
+        "F08"
+      ],
+      "status": "pending",
+      "cycles": 0,
+      "failure_reason": null,
+      "report_path": null,
+      "started_at": null,
+      "updated_at": "2026-05-02T18:29:09Z",
+      "completed_at": null
+    },
+    "F10": {
+      "name": "AI Summary Display",
+      "priority": 1,
+      "wave": 5,
+      "dependencies": [
+        "F07",
+        "F08"
+      ],
+      "status": "implemented",
+      "cycles": 0,
+      "failure_reason": null,
+      "report_path": "docs/F10-ai-summary-display/eval-report-2026-05-03T18-01-00Z.md",
+      "started_at": "2026-05-03T18:00:00Z",
+      "updated_at": "2026-05-03T18:05:00Z",
+      "completed_at": null
+    },
+    "F11": {
+      "name": "In-App Processing Notifications",
+      "priority": 2,
+      "wave": 4,
+      "dependencies": [
+        "F03",
+        "F07"
+      ],
+      "status": "fail",
+      "cycles": 3,
+      "failure_reason": "4 contract item(s) failed; UI-ENTRY-RENDER-01/UI-CROSS-FEATURE-01/E2E-CROSS-FEATURE-01 — ready thumbnail files return 200 but do not decode; E2E-PERSISTENCE-02 — panel never shows an in-flight uploading entry and library list did not refresh after upload completion",
+      "report_path": "docs/F11-in-app-processing-notifications/eval-report-2026-05-03T15-15-54Z.md",
+      "started_at": "2026-05-03T07:00:00Z",
+      "updated_at": "2026-05-03T15:15:54Z",
+      "completed_at": null
+    },
+    "F12": {
+      "name": "Administration Panel",
+      "priority": 2,
+      "wave": 3,
+      "dependencies": [
+        "F02",
+        "F03"
+      ],
+      "status": "done",
+      "cycles": 2,
+      "failure_reason": null,
+      "report_path": "docs/F12-administration-panel/eval-report-2026-05-03T03-00-00Z.md",
+      "started_at": "2026-05-02T20:18:00Z",
+      "updated_at": "2026-05-03T03:00:00Z",
+      "completed_at": "2026-05-03T03:00:00Z"
+    }
+  }
+}

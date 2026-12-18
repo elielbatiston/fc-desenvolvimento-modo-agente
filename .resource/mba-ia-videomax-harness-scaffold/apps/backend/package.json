@@ -1,0 +1,44 @@
+{
+  "name": "@videomax/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "prisma:generate": "prisma generate --allow-no-models",
+    "prisma:migrate": "prisma migrate deploy",
+    "prisma:migrate:dev": "prisma migrate dev",
+    "seed:auth-contract": "tsx scripts/seed-auth-contract.ts",
+    "seed:pipeline-contract": "tsx scripts/seed-pipeline-contract.ts",
+    "seed:video-library-contract": "tsx scripts/seed-video-library-contract.ts",
+    "seed:video-player-contract": "tsx scripts/seed-video-player-contract.ts"
+  },
+  "dependencies": {
+    "@fastify/multipart": "^9.4.0",
+    "@prisma/client": "^5",
+    "dotenv": "^16",
+    "fastify": "^5",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "@types/node": "^20",
+    "@typescript-eslint/eslint-plugin": "8.50.0",
+    "@typescript-eslint/parser": "8.50.0",
+    "dependency-cruiser": "^16",
+    "eslint": "9.39.4",
+    "knip": "^5",
+    "lint-staged": "^15",
+    "madge": "^8",
+    "prisma": "^5",
+    "tsx": "^4",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "overview": "A short test video covering the videomax processing pipeline including transcription and summary generation.",
+  "key_topics": [
+    "Background processing pipeline",
+    "Whisper transcription",
+    "GPT-4.1 nano summarization"
+  ]
+}
